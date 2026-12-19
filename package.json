@@ -13,24 +13,17 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.0.0",
-    "agents": "0.24.0",
-    "jose": "6.2.12",
-    "zod": "4.6.5"
+    "@rmlowe/mcp-worker-kit": "git+https://github.com/rmlowe/mcp-worker-kit.git#2631f74c03fdd29c9630d1d0a7f6a1ded395006a",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "esbuild": "0.28.2",
-    "miniflare": "5.20261006.1-alpha",
-    "wrangler": "^4.0.0"
-  },
-  "overrides": {
-    "agents": {
-      "@modelcontextprotocol/client": "2.2.0",
-      "@modelcontextprotocol/sdk": "1.31.0"
-    }
+    "miniflare": "5.20261216.0",
+    "wrangler": "^4.176.0",
+    "jose": "6.2.12"
   },
   "allowScripts": {
     "esbuild@0.28.2": true,
-    "workerd@1.20261006.1": true
+    "workerd@1.20261216.1": true
   }
 }
