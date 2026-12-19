@@ -103,7 +103,7 @@ Rollback: set `MCP_AUTH_MODE=disabled` and deploy, leaving Access protection in 
 - Ambiguous location, invalid input and upstream failure: explicit outcomes without invented travel advice.
 - Real MCP client sign-in, discovery, both tool calls and token refresh.
 
-The MCP/authentication pattern is adapted from the owner's Home Climate project. TfL request code is implemented independently against the [official API specification](https://api.tfl.gov.uk/swagger/docs/v1); the reviewed third-party TfL server was not copied.
+The Worker uses [MCP Worker Kit](https://github.com/rmlowe/mcp-worker-kit) for authentication and HTTP transport. TfL owns tool registration, schemas, upstream requests and deployment configuration. To upgrade the kit, pin the reviewed commit SHA in `package.json`, refresh the lockfile and run the checks above. TfL request code is implemented independently against the [official API specification](https://api.tfl.gov.uk/swagger/docs/v1); the reviewed third-party TfL server was not copied.
 
 ## Runtime regression coverage
 
