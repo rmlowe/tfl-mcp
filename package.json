@@ -13,7 +13,7 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@rmlowe/mcp-worker-kit": "git+https://github.com/rmlowe/mcp-worker-kit.git#2631f74c03fdd29c9630d1d0a7f6a1ded395006a",
+    "@rmlowe/mcp-worker-kit": "git+https://github.com/rmlowe/mcp-worker-kit.git#12aab2a868f1cb2b70cd3922cf0effe26029e3a8",
     "zod": "4.6.7"
   },
   "devDependencies": {

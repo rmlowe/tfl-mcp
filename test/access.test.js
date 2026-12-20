@@ -59,6 +59,9 @@ test('wrong issuer/audience, expired/future/missing claims, forged signatures an
     ['not yet valid', { nbf: now + 300 }], ['future issue', { iat: now + 300 }],
     ['missing expiry', { exp: undefined }], ['missing issued-at', { iat: undefined }],
     ['missing subject', { sub: undefined }], ['empty subject', { sub: '' }],
+    ['whitespace-only subject', { sub: '   ' }],
+    ['mixed user and service identity', { sub: 'test-user', common_name: 'test-client.access' }],
+    ['service identity without service registration', { sub: '', common_name: 'test-client.access' }],
     ['forged', {}, forgedKey], ['unknown key', {}, privateKey, { kid: 'unknown' }],
   ];
   for (const [name, changes, key, header] of cases) await t.test(name, async () => {
