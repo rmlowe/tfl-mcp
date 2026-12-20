@@ -30,4 +30,4 @@ jobs:
       - run: npm install --global npm@12.2.3 --ignore-scripts
       - run: |
           npm --version
-          npm ci
+          npm ci --strict-allow-scripts
