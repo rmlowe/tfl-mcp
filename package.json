@@ -23,6 +23,7 @@
     "jose": "6.2.12"
   },
   "allowScripts": {
+    "core-js-pure": false,
     "esbuild@0.28.2": true,
     "workerd@1.20261216.1": true
   }
